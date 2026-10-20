@@ -2,6 +2,8 @@ learn IT & aws at same time.
 https://www.aws.training/certification/
 
 大阪大学量子情報・量子生命研究センター：https://qiqb.osaka-u.ac.jp/
+Quantum logic gate
+https://en.wikipedia.org/wiki/Quantum_logic_gate
 
 piano + machine learning
 

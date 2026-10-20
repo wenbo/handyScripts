@@ -1,3 +1,5 @@
+Sit properly, please.
+
 ## お薦めのanimation
 SSS Song
 sesamestreet
@@ -27,6 +29,10 @@ you bet
 
 I grew up watching anime.
 I grew up watching Japanese cartoons.
+
+I prefer maison to father.
+I'm all out of money.
+I'm all out of ice cream.
 
 ## 「under + stand」 → 下に立つ／土台に立つ
 つまり、物事の「下（基礎）に立って物事を支える／把握する」

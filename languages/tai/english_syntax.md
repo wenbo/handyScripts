@@ -31,6 +31,9 @@ As I woke up holding a bottle, I realized I might have fallen asleep while drink
 
 ## 介词（Preposition） 是用来表示名词、代词或名词短语与句中其他词之间关系的词。
 它通常放在名词或代词前面，构成 介词短语，用来说明时间、地点、方向、原因、方式等。
+前置詞（preposition）とは、名詞、代名詞、または動名詞の前に置いて、場所、時間、方向、手段などの関係を示す語です。
+• 基本単語：in, on, at, to, from, with, by, of
+
 
 ## fer 来源于拉丁语动词 ferre，意思是： “携带、带来、承受、产生”
 | 单词           | 词根分析                   | 含义       |

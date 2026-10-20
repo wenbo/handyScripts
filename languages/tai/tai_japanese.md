@@ -3,12 +3,16 @@
 真似して言ってみてね。repeat after me
 
 見失った
+大ピンチ
 
 コーディネーショントレーニング
 
 発明者
 実践(じっせん)
 実験(じっけん)
+
+ドラえもん 四次元
+
 
 コマが進化
 コマの作り方は斎藤先生が教えてくれました。
@@ -24,6 +28,13 @@ It's a tie!
 小学校 居残り
 居残り勉強
 
+もうだめだと思った。
+还以为要完蛋了。
+I thought it was all over.
+
+
+一目置く と は
+一目置く（いちもくおく）とは、自分より相手が優れていると認め、敬意を払って一歩譲ることです。読み方は「いちもくおく」であり、「ひとめおく」とは読みません。
 
 
 ## 学霸必备，经典日剧
@@ -64,3 +75,12 @@ Praying mantis(祈るカマキリ)
 
 ## Q: 扇風機 どのような仕組みで動く？
 扇風機は、内蔵された「モーター」の力で羽根を回転させ、風を起こしています。電気エネルギーが運動エネルギーに変換され、①風を送り出す仕組み
+
+## dailyEnglish1
+公園で落とした帽子が管理事務所で見つかりましたので、お借りした帽子は洗濯してからお返しします。
+The hat Tai lost at the park was found at the park office, so I'll wash the hat we borrowed from the nursery school before returning it.
+The hat we lost at the park was found at the park office, so I'll wash the hat we borrowed before returning it.
+
+本日は3時頃のお迎えです。
+I'll pick up Tai around 3 p.m. today.
+I'll pick Tai up around 3 today.
