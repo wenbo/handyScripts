@@ -56,6 +56,11 @@ https://www.khanacademy.org/
 Notion創業者に聞いた：1億ユーザーにたどり着くまでの挑戦・反省、GenAI（生成AI）の未来への展望
 https://note.com/ai_insider/n/nccca90540f20
 
+## 政治家
+### 副首相
+<!--経歴-->
+1964年8月、河南省羅山県で生まれる。1985年に長春理工大学を卒業すると、南京理工大学（中国語版）の対外経済貿易学科に進学した。大学卒業後、中国北方工業公司に勤務する。以後、項目經理、中東に駐在する副処長、処長、国際貿易一部の副社長、副総裁、党委書記を歴任した。
+
 ## 吉松悠太
 https://soundquest.jp/about-author/
 自由派音楽理論
@@ -72,7 +77,6 @@ music math
 Lip-Bu Tan (born November 12, 1959) is an American business executive who has been chief executive officer (CEO) of Intel since 2025. He is also chairman of Walden International, a venture capital firm; a founding managing partner of Walden Catalyst Ventures and Celesta Capital; and holds numerous board positions. Tan was CEO of Cadence Design Systems from 2009 to 2021.
 
 陈立武于1959年出生于原马来亚联合邦（现马来西亚）柔佛州麻坡市的一个马来西亚华人家庭，父亲为马来西亚《南洋商报》主笔陈庆年，母亲周玉顺则曾任南洋大学女生宿舍的舍监。陈立武在新加坡长大受教育，他于南洋大学毕业，获得物理学的理学学士学位，之后在美国麻省理工学院主修核工程，获得理学硕士学位，并继续在该校攻读核工程博士学位。然而，在1979年三哩岛核泄漏事故后，核工业的就业机会锐减，因此陈立武离开了麻省理工学院，前往加利福尼亚州的旧金山大学，获得了工商管理硕士学位。
-
 
 ### リップ・ブー・タン
 1959年に現在のマレーシアで生まれたタン氏は、シンガポールで育ち、教育を受けた。南洋理工大学で物理学を専攻し、理学士号を取得して卒業した。その後、マサチューセッツ工科大学（MIT）で原子力工学の修士号を取得した。MIT卒業後は、カリフォルニア州のサンフランシスコ大学に進学し、経営学修士号を取得した。2022年には、半導体工業会（Semiconductor Industry Association）の最高栄誉であるロバート・N・ノイス賞を受賞した。
